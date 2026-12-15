@@ -18,5 +18,6 @@ Desenvolvedor de **automações e integrações**.Conecto sistemas: CRM Bitrix24
 
 | Projeto | O que é |
 |---|---|
+| [**Claude Desk Clock**](https://github.com/mathewsfs/claude-desk-clock) | Firmware próprio para ESP8266 que transforma um relógio de clima barato numa tela de status do Claude Code: mostra ao vivo o que cada sessão está fazendo e qual está esperando por você. Parado, volta a ser relógio, com rodízio de GIFs, 5 mostradores e uma página de configuração servida pelo próprio relógio. C++ (PlatformIO) e Python. |
 | [**MatDeck**](https://github.com/mathewsfs/matdeck) | Transforma um tablet ou celular Android antigo, ou um iPad 2, num Stream Deck para o PC Linux: TeamSpeak, Discord, Meet, OBS, Spotify e volume. Node.js, Flatpak, emparelhamento por PIN. |
 | [**Projeto de Traduções**](https://github.com/mathewsfs/projeto-de-traducoes) | Traduções de jogos para pt-BR, para jogar no Linux: Star Wars: Knights of the Old Republic e Warhammer 40,000: Space Marine. Uma pasta por jogo, com instalador que guarda os arquivos originais e desfaz tudo. Python. |
